@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T04:10:57Z",
+  "generatedAt": "2026-12-27T03:51:53Z",
   "items": [
     {
       "id": "fdct-ri-capability",
@@ -152,11 +152,11 @@
         "https://dsedt.gov.mo/pg_ead_lsye_intro"
       ],
       "status": "year_round",
-      "lastVerified": "2026-08-23",
+      "lastVerified": "2026-12-27",
       "category": "grant",
-      "lastFetched": "2026-12-25",
+      "lastFetched": "2026-12-27",
       "parseWarnings": [
-        "抓取公開頁失敗，沿用上一份日期"
+        "公開頁未找到截止日"
       ],
       "topics": [
         "創業"
@@ -225,9 +225,9 @@
         "https://www.dspa.gov.mo/"
       ],
       "status": "closed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-27",
       "category": "grant",
-      "lastFetched": "2026-12-26",
+      "lastFetched": "2026-12-27",
       "parseWarnings": [
         "公開頁未找到截止日"
       ],
